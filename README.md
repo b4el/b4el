@@ -40,13 +40,14 @@ trabalho_atual: Cashmiles — Customer Success + dev do Omnichat
 construindo:
   - Omnichat: CRM e atendimento omnichannel (WhatsApp, tarefas, vendas, gamificação)
   - Wanted Eggs: app da comunidade gamer para descobrir e votar em segredos dos jogos
-  - Assistente pessoal com IA: modelo local integrado ao Claude, indo para uma VPS
-como_eu_trabalho:
-  - Plano antes do código
-  - Branch + pull request + code review
-  - Testes automatizados (Playwright, Vitest, GoogleTest)
-  - Desenvolvimento assistido por IA (Claude Code), com eu decidindo e revisando
-  - Conferir em produção depois do merge
+  - Assistente pessoal com IA: Hermes Agent + modelo local, integrado ao Claude, indo para uma VPS
+como_eu_trabalho_com_ia:
+  - Memória: vault no Obsidian lido pelos agentes como contexto
+  - Planejar: discuto com o Claude e fecho o briefing
+  - Executar: Claude Code e Codex orquestrados no Orca, em paralelo
+  - Revisar: eu reviso plano, prints e diff; PR com code review e testes
+  - Produção: merge, deploy e conferência no ar
+  - Assistente: meu agente pessoal com o Hermes Agent, indo para uma VPS
 estudando:
   - Engenharia de Software (Estácio)
   - IA aplicada: modelos locais e agentes
@@ -112,6 +113,10 @@ gosto_de:
 ### 🤖 IA & Automação
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Orca_(orquestração_de_agentes)-1F2937?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hermes_Agent-6B21A8?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Obsidian_(memória_dos_agentes)-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" />
   <img src="https://img.shields.io/badge/Modelos_locais-555555?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   <img src="https://img.shields.io/badge/Chatbots-FF8A1F?style=for-the-badge&logoColor=white" />
@@ -142,7 +147,7 @@ gosto_de:
     <td colspan="2" valign="top">
       <h3>🎮 Portfólio 8-bit</h3>
       <a href="https://b4el.github.io"><img src="https://b4el.github.io/og-image.png" alt="Prévia do portfólio em estilo 8-bit" width="100%" /></a>
-      <p>Meu portfólio com cara de RPG 8-bit e padrão de site atual: <b>Astro</b> com <b>React</b> só nas partes interativas, versão em <b>português e inglês</b>, tema claro/escuro, acessível por teclado e com <b>Lighthouse 99–100</b>. Testes com Playwright para texto cortado, teclado, acessibilidade e SEO. Tem um segredo escondido. 🥚</p>
+      <p>Meu portfólio com cara de RPG 8-bit e padrão de site atual: personagem animado em sprite sheet, mapa do mundo, inventário com raridade, taverneiro e o <b>Grimório</b>, onde mostro como trabalho com agentes de IA. <b>Astro</b> com <b>React</b> só nas partes interativas, versão em <b>português e inglês</b>, acessível por teclado e com Lighthouse 96–100. Tem um segredo escondido. 🥚</p>
       <p>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
