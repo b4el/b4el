@@ -140,7 +140,9 @@ gosto_de:
         <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
         <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
       </p>
-      <p>🔒 Código privado da empresa · 📖 <a href="https://b4el.github.io/#missoes">estudo de caso no portfólio</a></p>
+      <p>📊 Ago–dez de 2026: <b>~730 commits meus (~70%)</b> · <b>6.252 testes</b> automatizados · <b>4 integrações</b> (Meta, Guru, Hotmart, ClickUp)</p>
+      <a href="https://b4el.github.io/omnichat/"><img src="https://b4el.github.io/omnichat/esteira.webp" alt="Esteira de atendimento do Omnichat, com dados fictícios" width="100%" /></a>
+      <p>🔒 Código privado da empresa · telas com dados fictícios, mostradas com autorização da Cashmiles · 📖 <a href="https://b4el.github.io/omnichat/"><b>ver o estudo de caso com telas</b></a></p>
     </td>
   </tr>
   <tr>
